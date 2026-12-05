@@ -13,7 +13,7 @@ importers:
         version: 4.3.5
       '@tailwindcss/vite':
         specifier: ^4.3.0
-        version: 4.3.5(vite@8.4.0(jiti@2.7.0))
+        version: 4.3.5(vite@8.4.1(jiti@2.7.0))
       chart.js:
         specifier: ^4.5.1
         version: 4.6.2
@@ -22,7 +22,7 @@ importers:
         version: 3.5.46
       vue-router:
         specifier: ^5.0.0
-        version: 5.6.0(@vue/compiler-sfc@3.5.46)(rolldown@1.3.4)(vite@8.4.0(jiti@2.7.0))(vue@3.5.46)
+        version: 5.6.1(@vue/compiler-sfc@3.5.46)(rolldown@1.3.4)(vite@8.4.1(jiti@2.7.0))(vue@3.5.46)
     devDependencies:
       '@eslint/js':
         specifier: ^10.0.0
@@ -32,7 +32,7 @@ importers:
         version: 1.65.2
       '@vitejs/plugin-vue':
         specifier: ^6.0.7
-        version: 6.1.0(vite@8.4.0(jiti@2.7.0))(vue@3.5.46)
+        version: 6.1.1(vite@8.4.1(jiti@2.7.0))(vue@3.5.46)
       autoprefixer:
         specifier: ^10.5.0
         version: 10.7.1(postcss@8.5.34)
@@ -50,7 +50,7 @@ importers:
         version: 4.3.5
       vite:
         specifier: ^8.0.0
-        version: 8.4.0(jiti@2.7.0)
+        version: 8.4.1(jiti@2.7.0)
       vue-eslint-parser:
         specifier: ^10.4.0
         version: 10.5.1(eslint@10.16.0(jiti@2.7.0))
@@ -408,8 +408,8 @@ packages:
   '@types/json-schema@7.0.15':
     resolution: {integrity: sha512-5+fP8P8MFNC+AyZCDxrB2pkZFPGzqQWUzpSeuuVLvm8VMcorNYavBqoFcxK8bQz4Qsbn4oUEEem4wDLfcysGHA==}
 
-  '@vitejs/plugin-vue@6.1.0':
-    resolution: {integrity: sha512-iRZJ4RVEnrQBIxfpJFFu5cJut0VN0ukptYXY7Vyl61z6F1p/r5Sfj2NxaJ3Y8eCPy3qurm2At9g4NN7kK++2fw==}
+  '@vitejs/plugin-vue@6.1.1':
+    resolution: {integrity: sha512-ESHe2nVa454xILK3YHLF0NCbtk6CMib3VdxAcGuyis1P6amD5WtTxkPXrQc6s6NtGzqz/Nf9aNA22wJJA8rK7g==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       vite: ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
@@ -1053,8 +1053,8 @@ packages:
   util-deprecate@1.0.2:
     resolution: {integrity: sha512-EPD5q1uXyFxJpCrLnCc1nHnq3gOa6DZBocAIiI2TaSCA7VCJ1UJDMagCzIkXNsUYfD1daK//LTEQ8xiIbrHtcw==}
 
-  vite@8.4.0:
-    resolution: {integrity: sha512-X2nUJg+9cutlz3hzqyO6p+WTwk9H257DjwAEf9EQYUFrQbDItmetadi9gYmb+l7VDy4r3VXLUnmLTwuPmzejDw==}
+  vite@8.4.1:
+    resolution: {integrity: sha512-2bl8n3+GkKBKQQR8CZC+t+3NvjWCBNh9S0Dbfu7hr7+Jjeg71jcZk7uKF6mo8GZXjIws+Nl6jhvAfHUO320VuQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -1102,8 +1102,8 @@ packages:
     peerDependencies:
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
 
-  vue-router@5.6.0:
-    resolution: {integrity: sha512-hOoP9WhMwSI7mJrXMw82OYiKxFsUv4EXjSD6p9Hti81uRtSxgOousPOqnCvEbFfUHtW5XOQl49Tl6mzrvbsHaw==}
+  vue-router@5.6.1:
+    resolution: {integrity: sha512-CgcxR/XBuqaDKwu0QnSEzosjPq7hbLXVhov5SD8CHmnh6NYjJRHuWFOfJhZvB6XCc7NGYl6sttHRxai+VUJ30g==}
     peerDependencies:
       '@pinia/colada': ^1.4.9
       '@vue/compiler-sfc': ^3.5.34 || ^3.6.0-0 || ^4.0.0
@@ -1398,12 +1398,12 @@ snapshots:
       postcss: 8.5.34
       tailwindcss: 4.3.5
 
-  '@tailwindcss/vite@4.3.5(vite@8.4.0(jiti@2.7.0))':
+  '@tailwindcss/vite@4.3.5(vite@8.4.1(jiti@2.7.0))':
     dependencies:
       '@tailwindcss/node': 4.3.5
       '@tailwindcss/oxide': 4.3.5
       tailwindcss: 4.3.5
-      vite: 8.4.0(jiti@2.7.0)
+      vite: 8.4.1(jiti@2.7.0)
 
   '@types/esrecurse@4.3.1': {}
 
@@ -1411,10 +1411,10 @@ snapshots:
 
   '@types/json-schema@7.0.15': {}
 
-  '@vitejs/plugin-vue@6.1.0(vite@8.4.0(jiti@2.7.0))(vue@3.5.46)':
+  '@vitejs/plugin-vue@6.1.1(vite@8.4.1(jiti@2.7.0))(vue@3.5.46)':
     dependencies:
       '@rolldown/pluginutils': 1.1.1
-      vite: 8.4.0(jiti@2.7.0)
+      vite: 8.4.1(jiti@2.7.0)
       vue: 3.5.46
 
   '@vue-macros/common@3.1.4(vue@3.5.46)':
@@ -2001,7 +2001,7 @@ snapshots:
       pathe: 2.0.3
       picomatch: 4.0.7
 
-  unplugin@3.7.0(rolldown@1.3.4)(vite@8.4.0(jiti@2.7.0)):
+  unplugin@3.7.0(rolldown@1.3.4)(vite@8.4.1(jiti@2.7.0)):
     dependencies:
       '@jridgewell/remapping': 2.3.5
       '@rolldown/pluginutils': 1.1.1
@@ -2009,7 +2009,7 @@ snapshots:
       webpack-virtual-modules: 0.6.2
     optionalDependencies:
       rolldown: 1.3.4
-      vite: 8.4.0(jiti@2.7.0)
+      vite: 8.4.1(jiti@2.7.0)
 
   update-browserslist-db@1.4.0(browserslist@4.29.6):
     dependencies:
@@ -2023,7 +2023,7 @@ snapshots:
 
   util-deprecate@1.0.2: {}
 
-  vite@8.4.0(jiti@2.7.0):
+  vite@8.4.1(jiti@2.7.0):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -2047,7 +2047,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  vue-router@5.6.0(@vue/compiler-sfc@3.5.46)(rolldown@1.3.4)(vite@8.4.0(jiti@2.7.0))(vue@3.5.46):
+  vue-router@5.6.1(@vue/compiler-sfc@3.5.46)(rolldown@1.3.4)(vite@8.4.1(jiti@2.7.0))(vue@3.5.46):
     dependencies:
       '@vue-macros/common': 3.1.4(vue@3.5.46)
       '@vue/devtools-api': 8.2.1
@@ -2063,12 +2063,12 @@ snapshots:
       picomatch: 4.0.7
       scule: 1.3.0
       tinyglobby: 0.2.17
-      unplugin: 3.7.0(rolldown@1.3.4)(vite@8.4.0(jiti@2.7.0))
+      unplugin: 3.7.0(rolldown@1.3.4)(vite@8.4.1(jiti@2.7.0))
       unplugin-utils: 0.3.2
       vue: 3.5.46
     optionalDependencies:
       '@vue/compiler-sfc': 3.5.46
-      vite: 8.4.0(jiti@2.7.0)
+      vite: 8.4.1(jiti@2.7.0)
     transitivePeerDependencies:
       - '@farmfe/core'
       - '@rsbuild/core'
