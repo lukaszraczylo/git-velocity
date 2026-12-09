@@ -16,7 +16,7 @@ importers:
         version: 4.3.5(vite@8.4.1(jiti@2.7.0))
       chart.js:
         specifier: ^4.5.1
-        version: 4.6.2
+        version: 4.6.3
       vue:
         specifier: ^3.5.34
         version: 3.5.47
@@ -537,8 +537,8 @@ packages:
   caniuse-lite@1.0.30001829:
     resolution: {integrity: sha512-FeVvlaVr3r+cdHIYXyZhtVkqroSYjYaoNxItxQNjusurUE+IqODawDsbzk02HJgi2RdKiaGGFm+EKbXku+yITg==}
 
-  chart.js@4.6.2:
-    resolution: {integrity: sha512-xachB+pPHjp0syJi7llUBA1w3kMYl6NF3o7eVrvjnWCT+IB2zMaF2pX5UYDiwbbfsioFEIRnAjreNOMsGj5TIA==}
+  chart.js@4.6.3:
+    resolution: {integrity: sha512-KbF9XJ3USE/eqhh5yNJh5fNIu/yDtVabYaNk2SueG86wpmN4XPAp+EAiOsTMQWdvnhUEDfvqd3RJuM37cWEKXg==}
     engines: {pnpm: '>=12'}
 
   chokidar@6.0.0:
@@ -1614,7 +1614,7 @@ snapshots:
 
   caniuse-lite@1.0.30001829: {}
 
-  chart.js@4.6.2:
+  chart.js@4.6.3:
     dependencies:
       '@kurkle/color': 0.6.6
 
