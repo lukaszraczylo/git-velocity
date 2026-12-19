@@ -6,7 +6,7 @@ require (
 	charm.land/bubbles/v2 v2.2.2
 	charm.land/lipgloss/v2 v2.1.1
 	github.com/bradleyfalzon/ghinstallation/v2 v2.19.0
-	github.com/go-git/go-git/v5 v5.19.4
+	github.com/go-git/go-git/v5 v5.19.5
 	github.com/google/go-github/v93 v93.0.0
 	github.com/shurcooL/githubv4 v0.0.0-20260209031235-2402fdf4a9ed
 	github.com/spf13/cobra v1.10.2
@@ -16,7 +16,7 @@ require (
 )
 
 require (
-	charm.land/bubbletea/v2 v2.3.0 // indirect
+	charm.land/bubbletea/v2 v2.4.1 // indirect
 	dario.cat/mergo v1.0.2 // indirect
 	github.com/Microsoft/go-winio v0.6.4 // indirect
 	github.com/ProtonMail/go-crypto v1.5.2 // indirect
