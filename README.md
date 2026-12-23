@@ -587,6 +587,12 @@ make test
 make build-spa
 ```
 
+## Telemetry
+
+The `analyze` command sends one anonymous adoption ping per run, including runs in the GitHub Action: project name, version and timestamp. It has a 2-second timeout and cannot block the analysis. Local builds report `dev`, and the ping drops that version.
+
+To opt out, set `DO_NOT_TRACK=1`, `OSS_TELEMETRY_DISABLED=1` or `GIT_VELOCITY_DISABLE_TELEMETRY=1`. In the GitHub Action, set the variable in the step `env`. See [oss-telemetry](https://github.com/lukaszraczylo/oss-telemetry#disabling-telemetry) for the wire format and source.
+
 ## 📄 License
 
 MIT License - see [LICENSE](LICENSE) for details.

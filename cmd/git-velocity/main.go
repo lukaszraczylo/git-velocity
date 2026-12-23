@@ -3,7 +3,9 @@ package main
 import (
 	"fmt"
 	"os"
+	"time"
 
+	telemetry "github.com/lukaszraczylo/oss-telemetry"
 	"github.com/spf13/cobra"
 
 	"github.com/lukaszraczylo/git-velocity/internal/app"
@@ -106,6 +108,9 @@ func newVersionCmd() *cobra.Command {
 }
 
 func runAnalyze(cmd *cobra.Command, args []string) error {
+	telemetry.Send("git-velocity", version.Version)
+	defer telemetry.Wait(2 * time.Second)
+
 	// Create and run the application
 	application, err := app.New(configPath, outputDir, verbose)
 	if err != nil {
