@@ -11,7 +11,7 @@ import (
 	"time"
 
 	"github.com/bradleyfalzon/ghinstallation/v2"
-	"github.com/google/go-github/v93/github"
+	"github.com/google/go-github/v94/github"
 
 	"github.com/lukaszraczylo/git-velocity/internal/config"
 	"github.com/lukaszraczylo/git-velocity/internal/domain/models"
@@ -75,7 +75,7 @@ func NewClient(ctx context.Context, cfg *config.Config) (*Client, error) {
 			return nil, fmt.Errorf("failed to create GitHub App transport: %w", err)
 		}
 
-		gh, err = github.NewClient(github.WithHTTPClient(&http.Client{Transport: itr}))
+		gh, err = github.NewClient(github.WithTransport(itr))
 		if err != nil {
 			return nil, fmt.Errorf("failed to create GitHub client: %w", err)
 		}
@@ -256,7 +256,7 @@ func getRateLimitResetTime(err error) *time.Time {
 	}
 
 	var rateLimitErr *github.RateLimitError
-	if errors.As(err, &rateLimitErr) && rateLimitErr.Rate.Reset.Time.After(time.Now()) {
+	if errors.As(err, &rateLimitErr) && rateLimitErr.Rate.Reset.After(time.Now()) {
 		t := rateLimitErr.Rate.Reset.Time
 		return &t
 	}
@@ -383,7 +383,7 @@ func (c *Client) GetCommitCountSince(ctx context.Context, owner, repo string, si
 	// In this case, we need to check if there are any commits at all
 	if resp.FirstPage == 0 && resp.NextPage == 0 {
 		// Make another call to actually count
-		opts.ListOptions.PerPage = 100
+		opts.PerPage = 100
 		var commits []*github.RepositoryCommit
 		err := c.retryWithBackoff(ctx, "count commits", func() error {
 			var err error
